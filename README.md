@@ -1,4 +1,11 @@
 ## Hi there 👋
+# Hi 👋 I'm Aditya
+
+- 🌱 I’m learning Web Development
+- 💻 Skills: HTML, CSS, JavaScript
+- 🚀 Projects: Coming soon
+- 📫 Contact: your@email.com
+
 
 <!--
 **dhakaaditya/dhakaaditya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
